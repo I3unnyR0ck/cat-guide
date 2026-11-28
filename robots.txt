@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://i3unnyr0ck.github.io/cat-guide/sitemap.xml
