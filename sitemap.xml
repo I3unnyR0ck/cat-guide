@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://i3unnyr0ck.github.io/cat-guide/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://i3unnyr0ck.github.io/cat-guide/articles/cassava-vs-tofu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -33,6 +33,18 @@
   <url>
     <loc>https://i3unnyr0ck.github.io/cat-guide/articles/motorcycle-carrier/</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://i3unnyr0ck.github.io/cat-guide/articles/tofu-litter-bugs/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://i3unnyr0ck.github.io/cat-guide/articles/scratcher-low-shed/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
